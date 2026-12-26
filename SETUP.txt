@@ -1,0 +1,18 @@
+MERA 2027 ERA - SETUP IN LENS STUDIO (5.x)
+
+1. New project. Import all PNG files and Mera2027.js.
+2. Add a Head Binding (Face 0, attach point: top of head). Add a child Image,
+   use card_mystery, and place it above the head.
+3. Duplicate it for Face 1.
+4. Add a Screen Text near the bottom, inside the safe area.
+5. Create a Scene Object, add a Script component, choose Mera2027.js.
+6. Fill the inputs:
+   results = main, paisa, topper, travel, glow, nautanki, golden (THIS ORDER)
+   mystery = card_mystery
+   card1, card2 = the two head images
+   prompt = the screen text
+   ding = optional sound from the Asset Library
+7. Test in Preview: open mouth to spin, tap to retry. Then test on your phone
+   with one face and with two faces.
+8. Publish. Name: Mera 2027 Era. Icon: lens_icon.png.
+   Tags: 2027, newyear, prediction, bestie
